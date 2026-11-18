@@ -24,7 +24,7 @@ export type Checkbox = Prettify<{
   setElementValue?: () => boolean;
   setSettingValue?: (val: boolean) => void;
   htmlOptions?: Partial<Record<'container' | 'checkbox' | 'label', Omit<HTMLOptions<any>, 'tag'>>> | null | undefined;
-  options?: {
+  options?: ElementCheckbox.Options & {
     direction?: ElementFlexDirection;
   }
 } & BaseElementModel>;
