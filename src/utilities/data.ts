@@ -75,7 +75,7 @@ export class ModStorage<T extends SettingsModel = SettingsModel> {
   }
 
   storageSize(): number {
-    return ModStorage.measureSize(this.extensionStorage);
+    return ModStorage.measureSize(ModStorage.dataCompress(this.playerStorage));
   }
 
   static dataDecompress<T = object>(string: string): T | null {
