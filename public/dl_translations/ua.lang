@@ -1,0 +1,39 @@
+# Навігація
+settings.button.back_button_hint = Назад
+settings.button.prev_button_hint = Попередня сторінка
+settings.button.next_button_hint = Наступна сторінка
+settings.page.label = $currentPage$ з $totalPages$
+settings.button.help_button_hint = Показати довідку
+
+# Головне меню
+mainmenu.button.wiki = Вікі
+mainmenu.button.repo = Репозиторій
+mainmenu.button.reset = Cкидання налаштувань
+mainmenu.button.import_export = Імпорт & Експорт
+mainmenu.meter.storage_hint = Повнота сховища: $percentage$%
+mainmenu.meter.storage_label = $currentCapacity$ / $maxCapacity$ KB
+
+# Імпорт & Експорт
+import-export.title = - Імпорт & Експорт -
+import-export.button.export_file = Експорт до файлу
+import-export.button.import_file = Імпорт з файлу
+import-export.button.export_clipboard = Експорт до буфера обміну
+import-export.button.import_clipboard = Імпорт з буфера обміну
+import_export.export.select_modules = Виберіть модулі для експорту.
+import_export.import.select_modules = Виберіть модулі для імпорту.
+import_export.text.not_sure = Не впевнені? Залиште все як є.
+
+# Модальне вікно
+modal.button.close = Закрити
+modal.button.ok = ОК
+modal.button.cancel = Скасувати
+modal.button.submit = Надіслати
+modal.button.confirm = Підтвердити
+modal.button.decline = Відхилити
+
+# Модуль версії
+module.version.version_update = Оновлення версії
+module.version.new_version_toast_title = Нова версія: $modName$, v$modVersion$
+
+# Налагодження
+debug.title = - Налагодження -
