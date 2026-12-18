@@ -143,3 +143,6 @@ export async function tryCatchAsync<T, E = unknown>(
     return { ok: false, error: mapError ? mapError(e) : (e as E) };
   }
 }
+
+// hell no
+(window as any).Themed ??= undefined;
